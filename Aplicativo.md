@@ -13,5 +13,6 @@ O iNutri está disponível para dispositivos Android, sendo facilmente acessíve
 Para adquirir o iNutri em seu dispositivo Android, basta procurar pelo aplicativo na Google Play Store usando a função de pesquisa. Uma vez encontrado, você pode instalá-lo com apenas um toque. Com isso, você terá o iNutri disponível em seu dispositivo Android para explorar todas as suas incríveis funcionalidades.
 
 Lembre-se de que o iNutri é oferecido gratuitamente, com suporte de anúncios e doações voluntárias da comunidade, graças à generosidade de seus desenvolvedores. Portanto, não hesite em aproveitar esta valiosa ferramenta que pode ajudar a transformar sua jornada de saúde e nutrição. Baixe o iNutri hoje mesmo e inicie sua busca por uma vida mais saudável e equilibrada!
+
 ![](https://i.pinimg.com/originals/97/d8/fb/97d8fba6edb893e96cf5dfabc1da657d.gif)
 
