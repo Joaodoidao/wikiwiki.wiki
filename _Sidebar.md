@@ -13,3 +13,7 @@
 * [Desenvolvimento](https://github.com/Joaodoidao/wikiwiki/wiki/Hist%C3%B3ria#o-desenvolvimento)
 * [Desenvolvedores](https://github.com/Joaodoidao/wikiwiki/wiki/Hist%C3%B3ria#os-desenvolvedores)
 
+**PI (Projeto Interdisciplinar)**
+
+* [ODS](https://github.com/Joaodoidao/wikiwiki/wiki/PI#ods-escolhida)
+* [Por que](https://github.com/Joaodoidao/wikiwiki/wiki/PI#mas-por-que)
