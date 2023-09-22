@@ -56,4 +56,5 @@ João também contribuiu para a criação de um logotipo marcante e da identidad
 Juntos, Eduardo Isaac, Lucas Godoy e João Gabriel formaram uma equipe incrivelmente talentosa e dedicada que transformou a visão do iNutri em uma realidade. Cada um deles trouxe suas habilidades únicas e paixões para o projeto, criando um aplicativo que não apenas ajudou as pessoas a melhorar sua alimentação, mas também inspirou outros a seguir seus sonhos e fazer a diferença no mundo.
 
 ![](https://img.freepik.com/premium-photo/best-friends-men-posing-orange-background_116547-36402.jpg)
+
 *Foto de Eduardo, Lucas e João para o Jornal Hoje de Londrina, amigos inseparáveis!*
