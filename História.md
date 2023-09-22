@@ -1,7 +1,7 @@
 # História do iNutri
-## "Códigos são como quebra-cabeças para mim, e eu adoro montar o futuro do iNutri." - Eduardo Isaac
-## "Minha paixão pela nutrição se tornou a essência do iNutri, porque a saúde é a base de tudo." - Lucas Godoy
-## "Cada pixel do iNutri é um pedaço do meu sangue e coração, porque a beleza está nos detalhes, todos eles." - João Gabriel
+*"Códigos são como quebra-cabeças para mim, e eu adoro montar o futuro do iNutri."* **- Eduardo Isaac**
+*"Minha paixão pela nutrição se tornou a essência do iNutri, porque a saúde é a base de tudo."* **- Lucas Godoy**
+*"Cada pixel do iNutri é um pedaço do meu sangue e coração, porque a beleza está nos detalhes, todos eles."* **- João Gabriel**
 ***
 
 ## O Motivo
