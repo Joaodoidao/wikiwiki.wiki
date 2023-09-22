@@ -1,4 +1,4 @@
 # Colaboradores
-João Gabriel
-Lucas Godoy
-Eduardo Isaac
+* João Gabriel
+* Lucas Godoy
+* Eduardo Isaac
