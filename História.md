@@ -57,4 +57,5 @@ Juntos, Eduardo Isaac, Lucas Godoy e João Gabriel formaram uma equipe incrivelm
 
 ![](https://img.freepik.com/premium-photo/best-friends-men-posing-orange-background_116547-36402.jpg)
 
+*  
 *Foto de Eduardo, Lucas e João para o Jornal Hoje de Londrina, amigos inseparáveis!*
