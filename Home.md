@@ -7,4 +7,4 @@ A melhor fonte de informações de iNutri para ficar por dentro de tudo sobre o 
 
 
 Aqui você encontra de tudo sobre o aplicativo de dietas iNutri.
-![](https://i.pinimg.com/originals/97/d8/fb/97d8fba6edb893e96cf5dfabc1da657d.gif)
+![](https://i.pinimg.com/originals/25/5a/de/255ade29aed56af713391029eb595d36.gif)
